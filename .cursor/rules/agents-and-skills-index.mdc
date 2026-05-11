@@ -1,0 +1,51 @@
+---
+description: Generated index of canonical .agents agents and skills
+alwaysApply: true
+---
+
+<!-- Managed by sync-agent-config; target=cursor; source=.agents/skills; mode=generated; regenerate=python3 .agents/skills/sync-agent-config/scripts/sync_agent_configs.py --sync -->
+
+# Canonical Agent Assets
+
+This file is generated from `.agents`.
+Use the canonical files there when you need the full definitions.
+
+## Custom Agents
+
+- `doc-manager.agent`: `.agents/doc-manager.agent.md`
+- `gap-resolver.agent`: `.agents/gap-resolver.agent.md`
+- `implementation-manager.agent`: `.agents/implementation-manager.agent.md`
+- `innovation-manager.agent`: `.agents/innovation-manager.agent.md`
+- `plan-manager.agent`: `.agents/plan-manager.agent.md`
+- `qa-manager.agent`: `.agents/qa-manager.agent.md`
+- `spec-manager.agent`: `.agents/spec-manager.agent.md`
+- `stabilization-manager.agent`: `.agents/stabilization-manager.agent.md`
+
+## Skills
+
+- `doc-explanation`: Create or update a Diataxis explanation document under docs/guides/<module>/<submodule>/ for concepts, rationale, architecture, and trade-offs. Use when readers need understanding rather than step-by-step instructions. (`.agents/skills/doc-explanation/SKILL.md`)
+- `doc-how-to`: Create or update a Diataxis how-to guide under docs/guides/<module>/<submodule>/ for readers solving a specific problem. Use when the reader already knows the basics and needs a practical recipe. (`.agents/skills/doc-how-to/SKILL.md`)
+- `doc-reference`: Create or update a Diataxis reference document under docs/guides/<module>/<submodule>/ for APIs, commands, configuration, contracts, or technical facts. Use when readers need authoritative lookup documentation rather than a guided workflow. (`.agents/skills/doc-reference/SKILL.md`)
+- `doc-tutorial`: Create or update a Diataxis tutorial under docs/guides/<module>/<submodule>/ for newcomers learning by doing. Use when the reader needs a guided lesson that leads to one successful outcome. (`.agents/skills/doc-tutorial/SKILL.md`)
+- `idea-intake`: Capture a raw product idea through a short interview and create the initial docs/ideas/<idea-name>/ brief. Use when an early concept needs structure before research, refinement, or PRD work. (`.agents/skills/idea-intake/SKILL.md`)
+- `idea-interview`: Clarify open questions for an existing idea and write a refinement document in docs/ideas/<idea-name>/. Use when uncertainty blocks research, presentation, or PRD handoff. (`.agents/skills/idea-interview/SKILL.md`)
+- `idea-presentation`: Present a refined idea for user signoff and prepare the spec-prd-writing handoff when approved. Use after intake, research, interview, or brainstorm artifacts exist. (`.agents/skills/idea-presentation/SKILL.md`)
+- `idea-research`: Research internal prior art and external options for an existing idea, then write findings in docs/ideas/<idea-name>/. Use when an idea needs evidence before refinement or PRD handoff. (`.agents/skills/idea-research/SKILL.md`)
+- `idea-team-brainstorm`: Facilitate a multi-perspective brainstorming session for an existing idea and write structured brainstorm artifacts under docs/ideas/<idea-name>/brainstorm/. (`.agents/skills/idea-team-brainstorm/SKILL.md`)
+- `implement-e2e-tests`: Implement the E2E layer of the test pyramid for an approved feature slice, with few high-value tests focused on user-critical workflows. Use after plan-tests and after lower test layers already cover the core logic and integration contracts. (`.agents/skills/implement-e2e-tests/SKILL.md`)
+- `implement-integration-tests`: Implement the integration-test layer of the test pyramid for an approved feature slice, with moderate coverage focused on contracts, boundaries, and cross-component behavior. Use after plan-tests and alongside implement-tdd when the spec and test plan identify behaviors that unit tests alone cannot prove. (`.agents/skills/implement-integration-tests/SKILL.md`)
+- `implement-tdd`: Implement an approved feature slice using pragmatic TDD, with explicit unit-test coverage for the generated code where the unit-test layer of the test pyramid applies. Use after plan-slice and plan-tests when a slice has clear acceptance criteria and a behavior-focused test plan. (`.agents/skills/implement-tdd/SKILL.md`)
+- `implementation-code-review`: Review a freshly implemented slice by dispatching focused code-review subagents, collecting actionable comments, and routing those comments back through an implementation subagent until they are resolved or explicitly deferred. Use inside implementation-manager after implement-tdd. (`.agents/skills/implementation-code-review/SKILL.md`)
+- `plan-slice`: Break a PRD, technical spec, architecture document, or feature plan into independently implementable vertical slices. Outputs a local slice plan or GitHub issues. Use after spec-manager or spec-tech-design to plan implementation order. (`.agents/skills/plan-slice/SKILL.md`)
+- `plan-tests`: Create a behavior-focused test plan for an approved implementation slice. Use after plan-slice and before implement-tdd to decide what to test, what not to test, and which tests should drive implementation. (`.agents/skills/plan-tests/SKILL.md`)
+- `proj-bootstrap`: Guide the user through the initial setup of the project by explaining the project's structure, key documentation, and how to get started. Use when a user is new to the project and needs orientation. (`.agents/skills/proj-bootstrap/SKILL.md`)
+- `qa-edge-cases`: Analyze implemented behavior for boundary conditions, unusual state combinations, negative paths, and missing coverage, then write a persistent edge-case review beside the spec. Use after implementation-manager. (`.agents/skills/qa-edge-cases/SKILL.md`)
+- `qa-performance-validation`: Validate whether the implemented solution meets documented performance criteria using repo-supported metrics, logs, or test outputs, then write a persistent performance validation artifact beside the spec. Use after integration and E2E execution when available. (`.agents/skills/qa-performance-validation/SKILL.md`)
+- `qa-security-review`: Review the implemented solution for security risks, missing safeguards, and unsafe trust-boundary assumptions, then write a persistent security review artifact beside the spec. Use after implementation-manager. (`.agents/skills/qa-security-review/SKILL.md`)
+- `spec-interview`: Interview the user relentlessly about a the design until reaching shared understanding, resolving each branch of the decision tree. Use when user wants to stress-test a plan, get grilled on their design, or mentions "grill me". (`.agents/skills/spec-interview/SKILL.md`)
+- `spec-prd-writing`: Produce a feature PRD through a focused interview, grounded in the project's context map, glossary, and existing specs. Use when starting a feature, enhancement, or significant change. (`.agents/skills/spec-prd-writing/SKILL.md`)
+- `spec-tech-design`: Generate a developer-focused technical spec and an architect-focused architecture document from an existing PRD in docs/specs/. (`.agents/skills/spec-tech-design/SKILL.md`)
+- `stabilize-bug-fix`: Triage and remediate actionable bug reports from qa-manager artifacts, fix confirmed defects, and update tests or docs so each finding is resolved or explicitly deferred. Use inside stabilization-manager after qa-manager. (`.agents/skills/stabilize-bug-fix/SKILL.md`)
+- `stabilize-performance-optimization`: Remediate confirmed performance issues from qa-manager artifacts with targeted optimizations, preserving behavior while improving the evidence available for QA re-validation. Use inside stabilization-manager after qa-manager. (`.agents/skills/stabilize-performance-optimization/SKILL.md`)
+- `stabilize-security-remediation`: Fix confirmed vulnerabilities and high-confidence security issues from qa-manager artifacts, add enforcement tests where practical, and prepare the slice for security re-validation. Use inside stabilization-manager after qa-manager. (`.agents/skills/stabilize-security-remediation/SKILL.md`)
+- `sync-agent-config`: Sync canonical agent artifacts from .agents into tool-specific folders for Claude, Cursor, GitHub Copilot, OpenCode, Codex, and Factory Droid. Use when agent configs, skills, or MCP server definitions must be replicated or validated across coding tools. (`.agents/skills/sync-agent-config/SKILL.md`)
